@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  SymbolicaPuzzle
 //
-//  Created by Sinem Akkaya on 15.10.2025.
+//  IOS Game Created by Sinem Akkaya on 15.10.2025. :) 👩🏻‍💻
 //
 
 import SwiftUI
